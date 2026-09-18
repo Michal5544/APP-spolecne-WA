@@ -1,11 +1,9 @@
 from flask import Flask
-
+from main.routes import main_bp
 app = Flask(__name__)
 
-
-@app.route("/")
-def index():
-    return "<h1>Úvodní stránka</h1>"
+#Registrace Blue Prints
+app.register_blueprint(main_bp)
 
 
 @app.route("/about")

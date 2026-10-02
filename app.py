@@ -1,11 +1,13 @@
-from flask import Flask
-from main.routes import main_bp
+from flask import Flask, render_template
+
 app = Flask(__name__)
 
 #Registrace Blue Prints
-app.register_blueprint(main_bp)
 
 
+@app.route("/")
+def index():
+    return render_template("index.html")
 @app.route("/about")
 def about():
     return "<h1>O aplikaci</h1>"

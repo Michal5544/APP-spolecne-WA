@@ -24,6 +24,15 @@
     <div class="page-wrapper shadow">
         {% include "components/header.html" %}
         {% include "components/menu.html" %}
+        <main class="main-content">
+            <div class="container-fluid px-4 py-4">
+
+                {% block content %}
+                <!-- Obsah jednotlivých stránek bude vložen zde. -->
+                {% endblock %}
+
+            </div>
+        </main>
         {% include "components/main.html" %}
         {% include "components/footer.html" %}
 

@@ -1,4 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
-  <component name="ProjectRootManager" version="2" project-jdk-name="~\Documents\IT3-WA\IT3-WA-26-app-spolecne\.venv" project-jdk-type="Python SDK" />
+  <component name="Black">
+    <option name="sdkName" value="Python 3.13 (IT3-WA-26-app-spolecne)" />
+  </component>
+  <component name="ProjectRootManager" version="2" project-jdk-name="Python 3.13 (IT3-WA-26-app-spolecne)" project-jdk-type="Python SDK" />
 </project>

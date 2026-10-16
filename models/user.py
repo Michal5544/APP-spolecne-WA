@@ -1,8 +1,9 @@
 class User:
-    def __init__(self,id, jmeno, prijmeni, email, nickname, role="uzivatel"):
+    def __init__(self,id, jmeno, prijmeni, password, email, nickname, role="uzivatel"):
         self.id = id
         self.jmeno = jmeno
         self.prijmeni = prijmeni
+        self.password = password
         self.email = email
         self.nickname = nickname
         self.role = role

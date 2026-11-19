@@ -1,65 +1,70 @@
 <!-- =====================================================
-             ZAČÁTEK HLAVNÍHO MENU
-             ===================================================== -->
-        <nav class="navbar navbar-expand-lg navbar-dark app-navbar">
-            <div class="container-fluid">
+     ZAČÁTEK HLAVNÍHO MENU
+     ===================================================== -->
+<nav class="navbar navbar-expand-lg navbar-dark app-navbar">
+    <div class="container-fluid">
 
-                <a class="navbar-brand fw-bold" href="{{ url_for('index') }}">
-                    PokéApp
-                </a>
+        <a class="navbar-brand fw-bold" href="{{ url_for('index') }}">
+            PokéApp
+        </a>
 
-                <button class="navbar-toggler"
-                        type="button"
-                        data-bs-toggle="collapse"
-                        data-bs-target="#mainMenu"
-                        aria-controls="mainMenu"
-                        aria-expanded="false"
-                        aria-label="Přepnout navigaci">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
+        <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#mainMenu"
+                aria-controls="mainMenu"
+                aria-expanded="false"
+                aria-label="Přepnout navigaci">
+            <span class="navbar-toggler-icon"></span>
+        </button>
 
-                <div class="collapse navbar-collapse" id="mainMenu">
-                    <ul class="navbar-nav ms-auto">
+        <div class="collapse navbar-collapse" id="mainMenu">
+            <ul class="navbar-nav ms-auto">
 
-                        <li class="nav-item">
-                            <a class="nav-link active"
-                               href="{{ url_for('index') }}">
-                                Domů
-                            </a>
-                        </li>
+                <li class="nav-item">
+                    <a class="nav-link active"
+                       href="{{ url_for('index') }}">
+                        Domů
+                    </a>
+                </li>
 
-                        <li class="nav-item">
-                            <a class="nav-link" href="#">
-                                Pokémoni
-                            </a>
-                        </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">
+                        Pokémoni
+                    </a>
+                </li>
 
-                        <li class="nav-item">
-                            <a class="nav-link" href="#">
-                                Typy
-                            </a>
-                        </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">
+                        Typy
+                    </a>
+                </li>
 
-                        <li class="nav-item">
-                            <a class="nav-link" href="{{ url_for('about') }}">
-                                O aplikaci
-                            </a>
-                        </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="{{ url_for('about') }}">
+                        O aplikaci
+                    </a>
+                </li>
 
-                        <li class="nav-item">
-                            <a class="nav-link" href="{{ url_for('auth.login') }}">
-                                Přihlásit se
-                            </a>
-                        </li>
-                        {% if session.get("uzivatel.io") is not name %}
-                        <li class="nav-link" href="{{ url_for('auth.profil') }}">
-                            profil
-                        </li>
-                    </ul>
-                </div>
+                <li class="nav-item">
+                    <a class="nav-link" href="{{ url_for('auth.login') }}">
+                        Přihlásit se
+                    </a>
+                </li>
 
-            </div>
-        </nav>
-        <!-- =====================================================
-             KONEC HLAVNÍHO MENU
-             ===================================================== -->
+                {% if session.get("uzivatel.io") %}
+                <li class="nav-item">
+                    <a class="nav-link" href="{{ url_for('auth.profil') }}">
+                        Profil
+                    </a>
+                </li>
+                {% endif %}
+
+            </ul>
+        </div>
+
+    </div>
+</nav>
+<!-- =====================================================
+     KONEC HLAVNÍHO MENU
+     ===================================================== -->

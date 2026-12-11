@@ -1,5 +1,6 @@
 from flask import Flask, render_template
 from auth import auth_bp
+
 app = Flask(__name__)
 
 #Registrace Blue Prints

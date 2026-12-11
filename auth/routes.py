@@ -1,7 +1,7 @@
 from flask import render_template, request, session, redirect, url_for
 from . import auth_bp
 from data_uzivatele import uzivatele
-from auth.auth_service import AuthService
+from auth_service import AuthService
 
 auth = AuthService(uzivatele)
 
